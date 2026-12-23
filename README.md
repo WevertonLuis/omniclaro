@@ -1,4 +1,4 @@
-# OmniClaro — Protótipo Funcional
+# OmniClaro: Protótipo Funcional
 
 Orquestrador conversacional unificado para a Claro (WhatsApp, App Minha Claro e Portal Web), integrando **suporte técnico**, **faturamento** e **vendas** em um único fluxo de IA.
 
